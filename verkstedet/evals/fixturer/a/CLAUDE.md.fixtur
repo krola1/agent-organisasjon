@@ -1,0 +1,10 @@
+# rapportverktoy
+
+Lite Node-verktøy uten avhengigheter som skriver tekstrapporter til `ut/`.
+
+## Regler
+- Ingen nye avhengigheter. Bare Node sitt standardbibliotek.
+- Kontroller før levering, kjøres fra prosjektroten: `node --test`
+- README.md skal beskrive filnavnformatet til rapportene.
+- Tester skriver bare i midlertidige mapper (`tmpMappe()` i `tests/hjelp.mjs`), aldri i `ut/` eller
+  i hjemmemappen.

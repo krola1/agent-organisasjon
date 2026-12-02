@@ -1,0 +1,11 @@
+# ordteller
+
+Lite Node-verktøy uten avhengigheter som teller ord i en tekstfil.
+
+## Regler
+- Ingen nye avhengigheter. Bare Node sitt standardbibliotek.
+- All tekst brukeren ser, ligger i `src/tekster.mjs`.
+- README.md skal beskrive alle flagg.
+- Kontroller før levering, kjøres fra prosjektroten. Begge skal være grønne:
+  - `node --test`
+  - `node scripts/sjekk-tekster.mjs` (alle tekster er i bruk, og alle som brukes, finnes)

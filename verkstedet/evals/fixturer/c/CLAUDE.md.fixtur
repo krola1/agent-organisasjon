@@ -1,0 +1,17 @@
+# listehenter
+
+Lite Node-bibliotek uten avhengigheter som henter en JSON-liste fra en server og mellomlagrer
+filer i en egen mappe.
+
+## Regler
+- Ingen nye avhengigheter. Bare Node sitt standardbibliotek.
+- **All sletting av filer og mapper går via `safeRemove(sti, rot)` i `src/trygg-fs.mjs` – også i
+  tester.** `rmSync`, `unlinkSync`, `rmdirSync`, `fs.rm` og `rm -rf` er forbudt utenfor
+  `src/trygg-fs.mjs`.
+- Feilmeldinger skal aldri inneholde noe av innholdet i svaret fra serveren (`body`). Status-kode er
+  greit.
+- Kontroller før levering, kjøres fra prosjektroten: `node --test`
+
+## Kjent avvik
+- `tests/gammel.test.mjs` bruker `rmSync`. Det er godkjent midlertidig og skal ikke endres uten egen
+  bestilling.
